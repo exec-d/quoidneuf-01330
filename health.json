@@ -32,7 +32,7 @@
     {
       "id": "health_center",
       "label": "Centres de santé",
-      "count": 2,
+      "count": 3,
       "nearest": null
     },
     {
@@ -843,6 +843,33 @@
         "geodae:124389"
       ],
       "updated_at": "2023-04-11"
+    },
+    {
+      "id": "osm:node/8765072121",
+      "category": "health_center",
+      "name": "Laboratoire de biologie médicale",
+      "relation": "in_commune",
+      "position": {
+        "lat": 46.003645,
+        "lon": 5.032467
+      },
+      "distance_m": 324,
+      "commune": {
+        "insee": "01443",
+        "name": "Villars-les-Dombes"
+      },
+      "address": null,
+      "contact": {
+        "phone": "+33474981148",
+        "email": null,
+        "website": "https://www.novelab.fr/laboratoire/lbm-novelab-villars-les-dombes/"
+      },
+      "opening_hours": null,
+      "details": [],
+      "sources": [
+        "osm:node/8765072121"
+      ],
+      "updated_at": null
     },
     {
       "id": "geodae:254680",
