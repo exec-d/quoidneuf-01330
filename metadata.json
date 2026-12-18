@@ -30,7 +30,7 @@
       "file": "public_services.json"
     }
   ],
-  "generated_at": "2026-12-14T20:46:42Z",
+  "generated_at": "2026-12-18T10:31:03Z",
   "generator_version": "0.1.0",
   "sources": [
     {
@@ -38,7 +38,7 @@
       "label": "Annuaire de l'administration (DILA)",
       "licence": "etalab-2.0",
       "url": "https://www.data.gouv.fr/datasets/service-public-gouv-fr-annuaire-de-ladministration-base-de-donnees-locales",
-      "retrieved_at": "2026-12-14T20:43:56Z",
+      "retrieved_at": "2026-12-18T10:29:37Z",
       "status": "ok"
     },
     {
@@ -46,7 +46,7 @@
       "label": "FINESS (Agence du Numérique en Santé)",
       "licence": "etalab-2.0",
       "url": "https://www.data.gouv.fr/datasets/finess-structures-1",
-      "retrieved_at": "2026-12-14T20:44:02Z",
+      "retrieved_at": "2026-12-18T10:29:43Z",
       "status": "ok"
     },
     {
@@ -54,7 +54,7 @@
       "label": "Annuaire Santé / RPPS (Agence du Numérique en Santé)",
       "licence": "etalab-2.0",
       "url": "https://www.data.gouv.fr/datasets/annuaire-sante-extractions-des-donnees-en-libre-acces-des-professionnels-intervenant-dans-le-systeme-de-sante-rpps",
-      "retrieved_at": "2026-12-14T20:44:47Z",
+      "retrieved_at": "2026-12-18T10:30:26Z",
       "status": "ok"
     },
     {
@@ -62,7 +62,7 @@
       "label": "Géo'DAE — Base nationale des défibrillateurs",
       "licence": "etalab-2.0",
       "url": "https://www.data.gouv.fr/datasets/geodae-base-nationale-des-defibrillateurs",
-      "retrieved_at": "2026-12-14T20:45:04Z",
+      "retrieved_at": "2026-12-18T10:30:45Z",
       "status": "ok"
     },
     {
@@ -70,7 +70,7 @@
       "label": "Réseau La Poste",
       "licence": "etalab-2.0",
       "url": "https://www.data.gouv.fr/datasets/liste-des-bureaux-de-poste-agences-postales-et-relais-poste",
-      "retrieved_at": "2026-12-09T17:53:48Z",
+      "retrieved_at": "2026-12-12T19:33:07Z",
       "status": "ok"
     },
     {
